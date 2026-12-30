@@ -1,0 +1,13 @@
+#pairing{display:flex;align-items:center;gap:24px;margin-bottom:22px;padding:16px 24px;background:var(--card);border:1px solid var(--line);border-radius:20px}
+#pairing img{width:224px;max-width:100%;image-rendering:pixelated;border-radius:10px}
+#pairing p{max-width:510px}
+#pairing div{min-width:0}
+#pairing details{margin-top:14px;font-size:14px}
+#pairing summary,#pairing a{color:var(--accent);cursor:pointer;font-weight:600}
+#fingerprint{display:block;max-width:510px;margin-top:8px;overflow-wrap:anywhere}
+#pairing select{padding:6px;margin-top:12px}
+.private{color:var(--accent);font-weight:600}
+#end{height:38px;padding:0 12px}
+#items .title{max-height:150px;display:block;overflow:auto}
+footer{text-align:center}
+@media(max-width:660px){header{gap:8px}.private{font-size:12px}#end{padding:0 8px;font-size:12px}.brand{font-size:22px}#pairing{flex-direction:column;gap:8px}.brand svg{width:30px}}

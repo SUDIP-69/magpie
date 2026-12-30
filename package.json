@@ -1,0 +1,16 @@
+{
+  "name": "magpie-wifi",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node wifi/server.js",
+    "build": "node build.js"
+  },
+  "dependencies": {
+    "@vercel/functions": "4.0.9",
+    "node-forge": "1.7.0",
+    "qrcode-generator": "1.4.4",
+    "tweetnacl": "1.0.3",
+    "ws": "^8.18.3"
+  }
+}
